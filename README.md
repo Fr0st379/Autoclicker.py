@@ -1,4 +1,4 @@
-# 🖱️ Auto-Clicker & Key-Replicator Pro
+# 🖱️ Auto-Clicker & Key-Replicator
  
 Aplicación de escritorio con interfaz gráfica (Tkinter) para **automatizar clics del ratón** y **repetir secuencias de teclas**, todo controlable mediante atajos de teclado globales que puedes personalizar.
  
